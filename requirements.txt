@@ -1,0 +1,11 @@
+torch>=2.2
+torchaudio>=2.2
+torchcodec
+tensorboard
+pretty_midi>=0.2.9
+music21>=9.1
+tqdm
+numpy
+scipy
+pandas
+matplotlib

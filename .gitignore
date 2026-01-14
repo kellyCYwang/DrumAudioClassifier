@@ -1,0 +1,7 @@
+output/
+.trae
+__pycache__/
+runs/
+.venv/
+*.bak
+checkpoints/
